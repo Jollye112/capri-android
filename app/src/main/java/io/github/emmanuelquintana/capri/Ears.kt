@@ -1314,6 +1314,7 @@ class Ears(private val service: CapriService) {
             "ja" -> "ja-JP"
             "de" -> "de-DE"
             "it" -> "it-IT"
+            "ro" -> "ro-RO"
             else -> Locale.getDefault().toLanguageTag()
         }
     }
