@@ -205,6 +205,28 @@ const TRAY = {
     pcReact: 'Reagisci al mio dispositivo',
     cloudFree: 'gratis, online', cloudSignin: 'Accedi a Ollama (modelli cloud gratuiti)…',
   },
+  ro: {
+    name: 'Română',
+    online: (port) => `Capri — ascultă pe ${port}`,
+    teleport: 'Teleportare', satellite: 'Privește satelitul', demo: 'Pornește demonstrația', help: 'Cum funcționează?',
+    report: 'Raport de misiune', talk: 'Vorbește cu ea', custom: 'Personalizeaz-o…', chatModel: 'Model AI', aiSetup: 'Configurează împreună cu ea…', failover: 'Folosește alt AI când acesta e ocupat', apiKey: 'Cheie API sau adresă…', noOllama: 'Ollama nu a fost găsit',
+    rest: 'Când se odihnește', restCorner: 'În colțul ei', restTaskbar: 'Pe bara de jos', watch: 'Privește', watchNone: 'Nimic, doar ține-mi companie',
+    theme: 'Stilul ferestrei', themeClassic: 'Clasic',
+    motion: 'Animații', motionAuto: 'Ca sistemul', motionFull: 'Complete', motionReduced: 'Reduse', motionOff: 'Oprite',
+    display: 'Afișare', displayAuto: 'Normală', displayGl: 'OpenGL (dacă fundalul e negru)', displaySoftware: 'Fără placa grafică (dacă rămâne negru)',
+    show: 'Adu-o înapoi', hide: 'Ascunde-o',
+    size: 'Mărime', small: 'Mică', medium: 'Medie', large: 'Mare', sound: 'Sunet', mute: 'Fără sunet',
+    soundsDir: 'Deschide dosarul de sunete', screen: 'Ecran', wander: 'Plimbă-te când nu faci nimic',
+    possess: 'Preia ferestrele', lang: 'Limbă', auto: 'Automat (sistem)', startup: 'Pornește cu Windows',
+    hooksOn: 'Hook-uri Claude Code: instalate', hooksOff: 'Instalează hook-urile Claude Code',
+    hooksRemove: 'Elimină hook-urile Claude Code', forget: 'Uită conversațiile noastre', quit: 'Ieșire',
+    sync: (percent, stage) => `Tu și ea: ${percent}% · ${stage}`, stages: ['Semnal slab', 'Contact', 'Sincronizați', 'Conectați', 'Contopiți'],
+    reminders: 'Mementouri', noReminders: 'Niciun memento (cere-i în chat)', cancelReminder: 'Anulează acest memento',
+    follow: 'Urmează-mă între ecrane', jealous: 'Geloasă pe alte AI-uri', closePages: 'Închide paginile altor AI-uri',
+    lookNow: 'Uită-te la ecranul meu', lookAuto: 'Uită-te la ecran din când în când',
+    pcReact: 'Reacționează la dispozitiv',
+    cloudFree: 'gratuit, online', cloudSignin: 'Conectare la Ollama (modele cloud gratuite)…',
+  },
 };
 
 module.exports = { TRAY, LANGS: Object.keys(TRAY) };
